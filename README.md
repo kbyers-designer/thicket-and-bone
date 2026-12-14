@@ -28,6 +28,6 @@ Option B — GitHub Pages (free):
 
 The form posts to info@thicketandbone.com through FormSubmit (no account needed). The very first submission triggers an activation email to info@thicketandbone.com: click the link in it once, and the form goes live for good. If the address changes, update the `action` URL on the `<form>` in `index.html`.
 
-## Updating later
+## Last Updated
 
-Edit `index.html` and re-upload (or push). Goodreads author link can be added to the footer once the author page is claimed.
+December 14, 2026
